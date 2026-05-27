@@ -12,9 +12,7 @@
 
   <div class="container">
 
-    <!-- Ліва панель -->
     <div class="panel left-panel">
-
       <h2>
         Курс валют на
         <span id="current-date"></span>
@@ -23,47 +21,42 @@
       <ul class="currency-list" id="currency-list">
         <li>Завантаження...</li>
       </ul>
-
     </div>
 
-    <!-- Права панель -->
     <div class="panel right-panel">
-
       <h2>Конвертер валют</h2>
 
-      <!-- Валюта -> Гривня -->
       <div class="converter-block">
+        <h3>З іноземної валюти у гривні</h3>
 
         <input type="number" id="amount-foreign" placeholder="Сума">
 
         <input list="currency-select" id="currency-input" placeholder="Валюта">
-
         <datalist id="currency-select"></datalist>
 
         <input type="number" id="amount-uah" placeholder="Гривні" readonly>
-
       </div>
 
       <hr>
 
-      <!-- Гривня -> Валюта -->
       <div class="converter-block">
+        <h3>З гривні в іноземну валюту</h3>
 
         <input type="number" id="amount-uah-reverse" placeholder="Гривні">
 
-        <input list="currency-select-reverse"
-               id="currency-input-reverse"
-               placeholder="Валюта">
-
+        <input list="currency-select-reverse" id="currency-input-reverse" placeholder="Валюта">
         <datalist id="currency-select-reverse"></datalist>
 
-        <input type="number"
-               id="amount-foreign-reverse"
-               placeholder="Сума у валюті"
-               readonly>
-
+        <input type="number" id="amount-foreign-reverse" placeholder="Сума у валюті" readonly>
       </div>
 
+      <hr>
+
+      <h3 id="history-title">Курс валюти за тиждень</h3>
+
+      <div id="history-output">
+        <p>Виберіть валюту зі списку зліва</p>
+      </div>
     </div>
 
   </div>

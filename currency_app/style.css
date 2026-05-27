@@ -15,6 +15,13 @@ body {
   padding: 20px;
   border-radius: 10px;
   width: 50%;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.left-panel h2,
+.right-panel h2,
+.right-panel h3 {
+  text-align: center;
 }
 
 .currency-list {
@@ -28,7 +35,17 @@ body {
   display: flex;
   justify-content: space-between;
   border-bottom: 1px solid #ddd;
-  padding: 10px 0;
+  padding: 12px 8px;
+  cursor: pointer;
+}
+
+.currency-item:hover {
+  background-color: #e8f3ff;
+}
+
+.currency-item.active {
+  background-color: #d9ecff;
+  font-weight: bold;
 }
 
 .converter-block {
@@ -44,4 +61,35 @@ input {
 
 hr {
   margin: 30px 0;
+}
+
+.history-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+.history-table th,
+.history-table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: left;
+}
+
+.history-table th {
+  background-color: #f2f2f2;
+}
+
+#history-output p {
+  text-align: center;
+}
+
+@media (max-width: 800px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .panel {
+    width: auto;
+  }
 }
