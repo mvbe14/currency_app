@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Валютний інформер</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="container">
+
+    <!-- Ліва панель -->
+    <div class="panel left-panel">
+
+      <h2>
+        Курс валют на
+        <span id="current-date"></span>
+      </h2>
+
+      <ul class="currency-list" id="currency-list">
+        <li>Завантаження...</li>
+      </ul>
+
+    </div>
+
+    <!-- Права панель -->
+    <div class="panel right-panel">
+
+      <h2>Конвертер валют</h2>
+
+      <!-- Валюта -> Гривня -->
+      <div class="converter-block">
+
+        <input type="number" id="amount-foreign" placeholder="Сума">
+
+        <input list="currency-select" id="currency-input" placeholder="Валюта">
+
+        <datalist id="currency-select"></datalist>
+
+        <input type="number" id="amount-uah" placeholder="Гривні" readonly>
+
+      </div>
+
+      <hr>
+
+      <!-- Гривня -> Валюта -->
+      <div class="converter-block">
+
+        <input type="number" id="amount-uah-reverse" placeholder="Гривні">
+
+        <input list="currency-select-reverse"
+               id="currency-input-reverse"
+               placeholder="Валюта">
+
+        <datalist id="currency-select-reverse"></datalist>
+
+        <input type="number"
+               id="amount-foreign-reverse"
+               placeholder="Сума у валюті"
+               readonly>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
